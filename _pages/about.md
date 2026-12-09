@@ -30,9 +30,9 @@ redirect_from:
 
 论文发表
 ======
-- Ji, X., Yao, H., Chen, D., & Feng, L.,  The Hand-Proximity Effect in Virtual Learning: How Interaction Design Influences Knowledge Acquisition. International Journal of Human–Computer Interaction, 2026, 1–20. https://doi.org/10.1080/10447318.2026.2744535
-- C. Cheng, H. Yao, Y. Wei and D. Chen, "ORMamba: Ordinal Regressive Multiscale Temporal Fusion Mamba for Action Quality Assessment," 2026 IEEE International Conference on Multimedia and Expo (ICME), Bangkok, Thailand, 2026, pp. 1-6, doi: 10.1109/ICME66108.2026.11790590.
-- C. Cheng, Q. Zhang, H. Yao, D. Chen, D. Zhou and P. Cao, "MamDiff: Style-Aware Co-Speech Gesture Generation via Multi-Scale Mamba and Autoregressive Diffusion," 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Bellevue, WA, USA, 2026, pp. 6406-6411, doi: 10.1109/SMC63593.2026.11788426.
+- Ji, X., Yao, H.*, Chen, D., & Feng, L.,  The Hand-Proximity Effect in Virtual Learning: How Interaction Design Influences Knowledge Acquisition. International Journal of Human–Computer Interaction, 2026, 1–20. https://doi.org/10.1080/10447318.2026.2744535
+- C. Cheng, H. Yao*, Y. Wei and D. Chen, "ORMamba: Ordinal Regressive Multiscale Temporal Fusion Mamba for Action Quality Assessment," 2026 IEEE International Conference on Multimedia and Expo (ICME), Bangkok, Thailand, 2026, pp. 1-6, doi: 10.1109/ICME66108.2026.11790590.
+- C. Cheng, Q. Zhang, H. Yao*, D. Chen, D. Zhou and P. Cao, "MamDiff: Style-Aware Co-Speech Gesture Generation via Multi-Scale Mamba and Autoregressive Diffusion," 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Bellevue, WA, USA, 2026, pp. 6406-6411, doi: 10.1109/SMC63593.2026.11788426.
 - Tian, Yuan, Cai, Hang, Yao, Huang, Chen, Di, Facial Expression Recognition Method Based on Octonion Orthogonal Feature Extraction and Octonion Vision Transformer, International Journal of Intelligent Systems, 2025, 6388642, 13 pages, 2025. https://doi.org/10.1155/int/6388642.
 - Yao, H.; Yang, X.; Chen, D.; Wang, Z.; Tian, Y. Facial Expression Recognition Based on Fine-Tuned Channel–Spatial Attention Transformer. Sensors 2023, 23, 6799. https://doi.org/10.3390/s23156799.
 - Liu, L.; Wei, Y.; Wang, Y.; Yao, H.; Chen, D. Using Double-Layer Patch-Based Contrast for Infrared Small Target Detection. Remote Sens. 2023, 15, 3839. https://doi.org/10.3390/rs15153839 .
