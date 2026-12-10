@@ -35,13 +35,13 @@ redirect_from:
 - C. Cheng, Q. Zhang, H. Yao*, D. Chen, D. Zhou and P. Cao, "MamDiff: Style-Aware Co-Speech Gesture Generation via Multi-Scale Mamba and Autoregressive Diffusion," 2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC), Bellevue, WA, USA, 2026, pp. 6406-6411, doi: 10.1109/SMC63593.2026.11788426.
 - Tian, Yuan, Cai, Hang, Yao, Huang, Chen, Di, Facial Expression Recognition Method Based on Octonion Orthogonal Feature Extraction and Octonion Vision Transformer, International Journal of Intelligent Systems, 2025, 6388642, 13 pages, 2025. https://doi.org/10.1155/int/6388642.
 - Yao, H.; Yang, X.; Chen, D.; Wang, Z.; Tian, Y. Facial Expression Recognition Based on Fine-Tuned Channel–Spatial Attention Transformer. Sensors 2023, 23, 6799. https://doi.org/10.3390/s23156799.
-- Liu, L.; Wei, Y.; Wang, Y.; Yao, H.; Chen, D. Using Double-Layer Patch-Based Contrast for Infrared Small Target Detection. Remote Sens. 2023, 15, 3839. https://doi.org/10.3390/rs15153839 .
+- Liu, L.; Wei, Y.; Wang, Y.; Yao, H.*; Chen, D. Using Double-Layer Patch-Based Contrast for Infrared Small Target Detection. Remote Sens. 2023, 15, 3839. https://doi.org/10.3390/rs15153839 .
 - Yao, Huang, Liping Liu, Yantao Wei, Di Chen, and Mingwen Tong. 2023. "Infrared Small-Target Detection Using Multidirectional Local Difference Measure Weighted by Entropy" Sustainability 15, no. 3: 1902. https://doi.org/10.3390/su15031902.
-- Hu, Meijia, Yantao Wei, Mengsiying Li, Huang Yao, Wei Deng, Mingwen Tong, and Qingtang Liu. 2022. "Bimodal Learning Engagement Recognition from Videos in the Classroom" Sensors 22, no. 16: 5932. https://doi.org/10.3390/s22165932.
+- Hu, Meijia, Yantao Wei*, Mengsiying Li, Huang Yao, Wei Deng, Mingwen Tong, and Qingtang Liu. 2022. "Bimodal Learning Engagement Recognition from Videos in the Classroom" Sensors 22, no. 16: 5932. https://doi.org/10.3390/s22165932.
 - X. Zhang, Y. Wei, W. Cao, H. Yao, J. Peng and Y. Zhou, "Local Correntropy Matrix Representation for Hyperspectral Image Classification," in IEEE Transactions on Geoscience and Remote Sensing, vol. 60, pp. 1-13, 2022, Art no. 5525813, doi: 10.1109/TGRS.2022.3162100.
 - Xiao G, Wei Y, Yao H, et al. Hierarchical broad learning system for hyperspectral image classification[J]. IET Image Processing, 2021.
 - Zhang X , Wei Y , Yao H , et al. Locally Homogeneous Covariance Matrix Representation for Hyperspectral Image Classification[J]. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2021, PP(99):1-1.
-- Zhang X, Wei Y, Yao H, et al. Improved Local Covariance Matrix Representation for Hyperspectral Image Classification[C]//IGARSS 2020-2020 IEEE International Geoscience and Remote Sensing Symposium. IEEE, 2020: 68-71.
+- Zhang X, Wei Y*, Yao H*, et al. Improved Local Covariance Matrix Representation for Hyperspectral Image Classification[C]//IGARSS 2020-2020 IEEE International Geoscience and Remote Sensing Symposium. IEEE, 2020: 68-71.
 - Yao, H., et al. (2020). "Broad Learning System with Locality Sensitive Discriminant Analysis for Hyperspectral Image Classification." Mathematical Problems in Engineering.
 
 招生专业
